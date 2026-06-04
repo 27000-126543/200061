@@ -7,6 +7,14 @@
       "passwordHash": "$2a$10$YSrvDfL9w4A3MZsVdJESxO4p5ro9ugjefTnWP15MYn085.x4zTPWS",
       "createdAt": "2026-06-04T14:19:36.920Z",
       "lastLoginAt": "2026-06-04T14:19:36.920Z"
+    },
+    {
+      "id": "13f04184-dc83-4ccc-9f55-fa4ab90294e4",
+      "username": "testuser2",
+      "email": "testuser2@example.com",
+      "passwordHash": "$2a$10$ANhWxQHQkDjoBsx4bvUVbed9czd75.1KptucYi2QF2Q0zIk3xw0Ta",
+      "createdAt": "2026-06-04T14:38:45.389Z",
+      "lastLoginAt": "2026-06-04T14:38:45.389Z"
     }
   ],
   "gameTime": 0,

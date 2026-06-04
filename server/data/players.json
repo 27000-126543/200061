@@ -114,8 +114,123 @@
         "trade": 0
       },
       "tradeHistory": []
+    },
+    "27ea1926-a328-40d4-8564-43c73dbffccf": {
+      "id": "27ea1926-a328-40d4-8564-43c73dbffccf",
+      "userId": "13f04184-dc83-4ccc-9f55-fa4ab90294e4",
+      "name": "testuser2",
+      "colonies": [
+        {
+          "id": "c1a263b7-a396-4411-8f53-99ca70b11a6b",
+          "name": "testuser2的首个殖民地",
+          "playerId": "27ea1926-a328-40d4-8564-43c73dbffccf",
+          "position": {
+            "x": 2.479396525847233,
+            "y": 57.149602702965694
+          },
+          "buildings": [],
+          "resourceNodes": [
+            {
+              "id": "42e5215b-91b6-4f4a-ad83-c976fa7741e5",
+              "type": "crystal",
+              "position": {
+                "x": 17,
+                "y": 14
+              },
+              "richness": 1.4589466266809827
+            },
+            {
+              "id": "591318dd-38be-4f5d-b466-19b918c19858",
+              "type": "metal",
+              "position": {
+                "x": 0,
+                "y": 12
+              },
+              "richness": 0.8454138947934785
+            },
+            {
+              "id": "f0dba1b3-e5e1-4f03-a0e6-f0be882e7bc6",
+              "type": "metal",
+              "position": {
+                "x": 17,
+                "y": 6
+              },
+              "richness": 1.0852711965450128
+            },
+            {
+              "id": "25a39d17-48f7-4f59-bf6d-f82cd87d741c",
+              "type": "crystal",
+              "position": {
+                "x": 18,
+                "y": 18
+              },
+              "richness": 0.9012406418835324
+            },
+            {
+              "id": "080041f6-2af1-47cc-89c7-8e2c078d060a",
+              "type": "metal",
+              "position": {
+                "x": 3,
+                "y": 9
+              },
+              "richness": 1.239721729096163
+            },
+            {
+              "id": "db313aca-492e-4d93-bb06-315a72bbacc9",
+              "type": "energy",
+              "position": {
+                "x": 10,
+                "y": 2
+              },
+              "richness": 1.3292303484326942
+            },
+            {
+              "id": "d1fd9e2a-7baf-47fa-93c0-eebb171624c9",
+              "type": "energy",
+              "position": {
+                "x": 0,
+                "y": 8
+              },
+              "richness": 1.1902621840596965
+            },
+            {
+              "id": "277d48d1-ecb4-4ace-8dee-eddfcff4c030",
+              "type": "metal",
+              "position": {
+                "x": 0,
+                "y": 2
+              },
+              "richness": 0.7822170960963191
+            }
+          ],
+          "population": 10,
+          "maxPopulation": 50,
+          "overallEfficiency": 1
+        }
+      ],
+      "fleets": [
+        {
+          "id": "243a65b2-3977-4cf2-8ca5-5ddd8a3e197f",
+          "name": "第一舰队",
+          "ships": [],
+          "totalPower": 0,
+          "progress": 0
+        }
+      ],
+      "resources": {
+        "energy": 10000,
+        "metal": 5000,
+        "crystal": 2000
+      },
+      "technologies": {
+        "energy": 0,
+        "weapon": 0,
+        "colonization": 0,
+        "trade": 0
+      },
+      "tradeHistory": []
     }
   },
-  "gameTime": 265,
-  "lastTickTime": "2026-06-04T14:34:36.232Z"
+  "gameTime": 380,
+  "lastTickTime": "2026-06-04T14:48:46.804Z"
 }
