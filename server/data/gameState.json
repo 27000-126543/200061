@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "id": "4b2843e4-8929-48e3-bf61-75d815d0c850",
+      "username": "testuser1",
+      "email": "testuser1@example.com",
+      "passwordHash": "$2a$10$YSrvDfL9w4A3MZsVdJESxO4p5ro9ugjefTnWP15MYn085.x4zTPWS",
+      "createdAt": "2026-06-04T14:19:36.920Z",
+      "lastLoginAt": "2026-06-04T14:19:36.920Z"
+    }
+  ],
+  "gameTime": 0,
+  "lastTickTime": "2026-06-04T14:14:46.833Z",
+  "announcements": []
+}

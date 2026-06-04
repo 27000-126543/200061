@@ -73,6 +73,7 @@ export interface Fleet {
 
 export interface Player {
   id: string;
+  userId: string;
   name: string;
   colonies: Colony[];
   fleets: Fleet[];
